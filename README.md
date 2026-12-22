@@ -46,7 +46,7 @@ Hey, I'm Koen. I build software products and experiment with artificial intellig
 
 | Project | Description |
 |---|---|
-| Life Pipeline | Personal strategic portfolio management platform for tracking projects, roadmaps and milestones. Private source code. |
+| [Life Pipeline](https://github.com/koenkirschner21-oss/life-pipeline-showcase) | Personal strategic portfolio management platform for tracking projects, roadmaps and milestones. Private source code. |
 | [Student Window Cleaning](https://github.com/koenkirschner21-oss/student-window-cleaning) | Commercial service business website and digital customer acquisition infrastructure. |
 | [Government, Economics and Management Association (GEMA)](https://github.com/koenkirschner21-oss/gema-website) | Custom website supporting student engagement, event promotion and access to organizational resources. |
 | [Business Technology Group (BTG)](https://github.com/HimanshuS10/Business-Tech-Groups) | Collaboratively developed digital platform supporting a student-led technology organization. |
