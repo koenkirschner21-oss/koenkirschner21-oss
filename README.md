@@ -13,7 +13,8 @@ Hey, I'm Koen. I build software products and experiment with artificial intellig
       <strong>PAIOS — Personal AI Operating System</strong><br><br>
       A cross-platform personal AI ecosystem featuring governed agents, persistent context and connected web, macOS and iOS applications.<br><br>
       <strong>Stack:</strong> Next.js, TypeScript, Supabase, Tauri and SwiftUI.<br><br>
-      <em>Independent project · Private source code</em>
+      <em>Independent project · Private source code</em><br><br>
+      <a href="https://github.com/koenkirschner21-oss/paios-showcase">View technical showcase →</a>
     </td>
   </tr>
   <tr>
