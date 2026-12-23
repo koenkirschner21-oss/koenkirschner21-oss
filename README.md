@@ -25,7 +25,7 @@ Hey, I'm Koen. I build software products and experiment with artificial intellig
       <strong>SKYJACK Financial Intelligence</strong><br><br>
       An AI-enabled financial intelligence prototype connecting data validation, analysis and executive decision-making. Second place at the 2026 Prompt to Pitch competition, earning a $1,000 team prize.<br><br>
       <strong>Stack:</strong> React, TypeScript and AI integration.<br><br>
-      <a href="https://github.com/koenkirschner21-oss/skyjack-financial-intelligence">View public repository →</a><br>
+      <a href="https://skyjack-portfolio-demo.vercel.app">Live Demo →</a> · <a href="https://github.com/koenkirschner21-oss/skyjack-financial-intelligence">Repository →</a><br>
       <em>Student competition prototype; not an officially deployed SKYJACK product.</em>
     </td>
   </tr>
