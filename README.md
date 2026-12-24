@@ -37,7 +37,8 @@ Hey, I'm Koen. I build software products and experiment with artificial intellig
       <strong>Gryph ClubConnect</strong><br><br>
       An independently developed software platform for student organization discovery, membership management, events and internal operations.<br><br>
       The project encompasses customer discovery, product strategy, design and full-stack development.<br><br>
-      <a href="https://github.com/koenkirschner21-oss/gryph-club-connect-ui-portfolio">View public UI showcase →</a>
+      <a href="https://clubconnect-portfolio-edition.vercel.app">Live Demo →</a> · <a href="https://github.com/koenkirschner21-oss/gryph-club-connect-ui-portfolio">UI Showcase →</a><br>
+      <em>Portfolio edition · Fictional records and local interactions.</em>
     </td>
   </tr>
 </table>
